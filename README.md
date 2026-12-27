@@ -123,7 +123,9 @@ Las dos son variables, subset latino, licencia OFL (textos en `/fonts`). Se sirv
 propio sitio para no depender de Google Fonts y evitar el salto de texto al cargar. Para un
 idioma fuera del subset latino hay que descargar el subset correspondiente.
 
-`og-image.png` (1200×630) es la imagen que sale al compartir el link.
+`og-share.png` (1200×630) es la imagen que sale al compartir el link. WhatsApp la recorta a un
+cuadrado central, así que todo lo importante va en los 630px del medio. Si se cambia, conviene
+usar otro nombre de archivo para que las apps no muestren la versión en caché.
 
 ---
 

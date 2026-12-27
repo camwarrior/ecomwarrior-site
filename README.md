@@ -1,6 +1,6 @@
 # Ecom Warrior LLC — Landing Page
 
-**Live:** https://ecomwarrior-site.vercel.app
+**Live:** https://www.ecomwarriorllc.com
 **Repo:** https://github.com/camwarrior/ecomwarrior-site
 **Deploy:** Vercel — auto-deploy en cada push a `main`
 
@@ -178,5 +178,4 @@ Vercel despliega automáticamente en cada push a `main`.
 
 - [ ] Agregar el link de WhatsApp en `#contact` cuando esté el número real (el placeholder se quitó)
 - [ ] Confirmar que `contact@ecomwarriorllc.com` recibe los envíos de Formspree
-- [ ] Dominio propio en Vercel (al cambiarlo, actualizar canonical, `og:url`, `og:image` y JSON-LD)
 - [ ] Email de confirmación automático en Formspree
